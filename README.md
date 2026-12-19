@@ -1,22 +1,35 @@
 ![HOWL — Moniruzzaman Mahadi, Dhaka. A white horse gallops beneath an orange moon.](./howl.gif)
 
-## Hey, I’m Mahadi.
+My [World Cup model](https://github.com/m-mahadi/worldcup-ml) picked **all 12 group winners**. It also got roughly one match in three wrong. [I wrote about both.](https://momahadi.xyz/world-cup-model.html)
 
-I keep pausing movies to look at individual frames. It got bad enough that I [built a shortcut for it](https://github.com/m-mahadi/shotbank).
+I’m Mahadi, an AI product engineer in Dhaka. I spend most of my time on handwritten exams, Bangla law and the question of how to tell when a model is bluffing. I also put Tetris on my [Kindle](https://github.com/m-mahadi/monir-kindle-modpack).
 
-I’m an AI product engineer in Dhaka. A lot of my work starts with a question about what a model actually did. Did it read the student’s handwriting correctly? Did it use the Bangla statute I gave it? How would anyone catch it if it didn’t?
+### The work
 
-### Things I’ve been making
+**[Bujhchi](https://github.com/m-mahadi/bujhchi)** · [Android](https://github.com/m-mahadi/bujhchi-app)<br>
+Students scan their handwritten answers. A teacher checks the suggested marks against a rubric and decides what counts.
 
-- **[Bujhchi](https://github.com/m-mahadi/bujhchi)** lets teachers grade handwritten exams. AI suggests a mark. The teacher gets the last word.
-- **[BDLex](https://github.com/m-mahadi/bangladesh-legal-qa)** tests whether small language models use the law they’re given. We ran the questions in Bangla and English. [Read the paper](https://arxiv.org/abs/2608.30327).
-- **[Typi](https://github.com/m-mahadi/typi)** is a typewriter for Windows. It saves plain Markdown and politely refuses to let me paste.
-- **[Howl](https://github.com/m-mahadi/howl-newspaper)** turns research feeds into a little newspaper about the problems you’re working on.
+**[Do small models use the law you give them?](https://github.com/m-mahadi/bangladesh-legal-qa)** · [Paper at NLLP, EMNLP 2026](https://aclanthology.org/2026.nllp-1.24/)<br>
+We built a bilingual benchmark for Bangladeshi law and tested how models answered the same questions with and without the relevant statutes.
 
-### Things I’ve been writing
+**[Football scouting toolkit](https://github.com/m-mahadi/top5-football-dataset)**<br>
+Two seasons, five European leagues, 3,591 players. I merged four sources to compare players across teams. If your team has the ball most of the game, how many chances do you actually get to make a tackle?
 
-[On Designing a Codebase](https://momahadi.xyz/on-designing-a-codebase.html) · [Where my World Cup model broke down](https://momahadi.xyz/world-cup-model.html) · [Doraemon, Dhaka and One Boy’s Dream](https://momahadi.xyz/doraemon-dhaka.html)
+**[80s Anime, Cel & Print](https://github.com/m-mahadi/anime-80s-skill)**<br>
+An art direction skill for record sleeves, posters, zines and other things I wish I could pick up at a secondhand shop. Limited inks, worn paper, big lettering.
 
-Lately I’ve been making short films with code. The letters up top are drawn again every few frames. I tried making them perfectly still once. Hated it.
+### On my machine
 
-[Portfolio](https://momahadi.xyz/) · [Design experiments](https://momahadi.xyz/designs.html) · [More writing](https://momahadi.xyz/writing.html) · [X](https://x.com/momahadi_)
+I save movie frames with [ShotBank](https://github.com/m-mahadi/shotbank), pull them up [on my phone](https://github.com/m-mahadi/shotbank-viewer) during a shoot and archive footage with [Vamos](https://github.com/m-mahadi/vamos-telegram-vault). The horse up top came from a short film I made with code.
+
+- [Portable Agent Memory](https://github.com/m-mahadi/portable-agent-memory) lets my coding agents share a memory I can open in a text editor.
+- [Howl](https://github.com/m-mahadi/howl-newspaper) turns research feeds into a personal newspaper.
+- [Research Paper Polish](https://github.com/m-mahadi/research-paper-polish) helps me find the sentences that make a reader stop and reread a paragraph.
+
+### Writing
+
+[On Designing a Codebase](https://momahadi.xyz/on-designing-a-codebase.html) — What building Bujhchi taught me about trusting an agent’s patch.<br>
+[Every Word Must Justify Its Existence](https://momahadi.xyz/every-word-must-justify-its-existence.html) — How I test whether a skill earns its place.<br>
+[Doraemon, Dhaka and One Boy’s Dream](https://momahadi.xyz/doraemon-dhaka.html) — A robot cat, AlexNet and the long way from one to the other.
+
+[All essays](https://momahadi.xyz/writing.html) · [Design experiments](https://momahadi.xyz/designs.html) · [Portfolio](https://momahadi.xyz/) · [X](https://x.com/momahadi_)
